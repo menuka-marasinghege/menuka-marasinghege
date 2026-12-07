@@ -26,5 +26,6 @@ See my [cybersecurity portfolio](https://github.com/menuka-marasinghege/cybersec
 
 ## Contact
 
-menukahansira@gmail.com · [LinkedIn](www.linkedin.com/in/menuka-hansira-355550347)
+menukahansira@gmail.com · [LinkedIn]
+(www.linkedin.com/in/menuka-hansira-355550347)
 https
